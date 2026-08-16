@@ -1,0 +1,54 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#8d2db5;
+    overflow:hidden;
+}
+
+.container{
+    position:relative;
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+}
+
+.ball{
+    width:250px;
+    animation:bounce 1s infinite ease-in-out;
+    transform-origin:center bottom;
+}
+
+/* Bounce Animation */
+@keyframes bounce{
+
+    0%{
+        transform:translateY(0) scaleX(1.05) scaleY(0.9);
+    }
+
+    25%{
+        transform:translateY(-180px) scale(1);
+    }
+
+    50%{
+        transform:translateY(-320px);
+    }
+
+    75%{
+        transform:translateY(-180px);
+    }
+
+    100%{
+        transform:translateY(0) scaleX(1.05) scaleY(0.9);
+    }
+
+}

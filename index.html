@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bouncing Ball</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    /* background: #d5c6db; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.ball {
+    width: 250px;
+    animation: bounce 1.2s infinite ease-in-out;
+}
+
+@keyframes bounce {
+
+    0% {
+        transform: translateY(150px);
+    }
+
+    50% {
+        transform: translateY(-150px);
+    }
+
+    100% {
+        transform: translateY(150px);
+    }
+}
+
+</style>
+
+</head>
+
+<body background="./bouncing.png">
+
+<img class="ball" src="./download.png">
+
+</body>
+</html>
